@@ -1,2 +1,2 @@
 
-<img width="1536" height="1024" alt="UML" src="https://github.com/user-attachments/assets/9b06c575-1653-4695-9522-79b1bdb6210f" />
+<img width="1536" height="1024" alt="Diagrama UML" src="https://github.com/user-attachments/assets/2f45fb19-9df8-43cf-b535-3293a8fd384e" />
